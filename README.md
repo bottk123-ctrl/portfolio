@@ -12,6 +12,7 @@ portfolio/
 ├── index.html   # markup with data-ru / data-en translations
 ├── styles.css   # styling
 ├── script.js    # language toggle (persisted in localStorage)
+├── assets/      # project preview images (1200x750 JPEG)
 └── .nojekyll    # tells GitHub Pages to serve files as-is
 ```
 

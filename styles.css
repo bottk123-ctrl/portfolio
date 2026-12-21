@@ -184,7 +184,7 @@ a { color: inherit; text-decoration: none; }
 /* GRIDS */
 .grid { display: grid; gap: 18px; }
 .grid--services { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
-.grid--work { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.grid--work { grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); }
 .grid--steps { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 
 /* CARDS */
@@ -223,6 +223,7 @@ a { color: inherit; text-decoration: none; }
 .project {
   display: flex;
   flex-direction: column;
+  overflow: hidden;
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -234,6 +235,22 @@ a { color: inherit; text-decoration: none; }
   border-color: rgba(var(--accent-rgb), 0.5);
   background: var(--card-hover);
 }
+.project__shot {
+  aspect-ratio: 16 / 10;
+  margin: -24px -24px 20px;
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+  background: #0a1326;
+}
+.project__shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.3s;
+}
+.project:hover .project__shot img { transform: scale(1.03); }
 .project__top {
   display: flex;
   align-items: center;
@@ -248,7 +265,25 @@ a { color: inherit; text-decoration: none; }
   font-weight: 600;
 }
 .project__arrow { color: var(--accent); font-size: 1.1rem; }
-.project p { color: var(--muted); font-size: 0.93rem; margin: 0 0 18px; flex: 1; }
+.project__desc { color: var(--muted); font-size: 0.93rem; margin: 0 0 14px; flex: 1; }
+.project__result {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--text);
+  background: rgba(var(--accent-rgb), 0.08);
+  border: 1px solid rgba(var(--accent-rgb), 0.22);
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin: 0 0 16px;
+}
+.project__result-mark {
+  flex: none;
+  color: var(--accent);
+  font-weight: 700;
+}
 
 .tags { display: flex; flex-wrap: wrap; gap: 7px; }
 .tags span {
