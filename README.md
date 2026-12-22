@@ -41,8 +41,20 @@ All texts live in `index.html`. Each translatable element carries both languages
 <span data-ru="Услуги" data-en="Services">Услуги</span>
 ```
 
-Change both attributes to update the copy. Add or remove service/project cards by
-copying the existing `<article class="card">` / `<a class="project">` blocks.
+Images use `data-ru-alt` / `data-en-alt` for the translated `alt` text.
+Add or remove services in the `<ul class="pricelist">` list and projects in
+`<article class="project">` / `<ul class="worklist">` blocks.
+
+## Language
+
+Russian is the default. English can be forced with `?lang=en`; the toggle
+stores the choice in `localStorage` and keeps the URL in sync. Titles and
+meta descriptions for both languages live in `script.js` (`META`).
+
+## Fonts
+
+Unbounded (display), Golos Text (body), JetBrains Mono (repo slugs) — loaded
+from Google Fonts with Cyrillic and Latin subsets.
 
 ## License
 

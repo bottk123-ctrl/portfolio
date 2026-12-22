@@ -3,337 +3,380 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Romanchik — Python Developer · Automation</title>
-  <meta name="description" content="Python developer building Telegram bots, scrapers, dashboards and FFmpeg video pipelines. Автоматизация рутины: боты, парсеры, дашборды, видео." />
-  <meta property="og:title" content="Romanchik — Python Developer · Automation" />
-  <meta property="og:description" content="Telegram bots, scrapers, dashboards and video pipelines — from idea to a working product." />
+  <title>Romanchik — Python-разработчик: боты, автоматизация, дашборды</title>
+  <meta name="description" content="Python-разработчик из Минска: Telegram-боты, парсеры, дашборды и видео-пайплайны. Беру задачу целиком — от обсуждения до запуска." />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#F2F3EE" />
+  <meta property="og:title" content="Romanchik — Python-разработчик: боты, автоматизация, дашборды" />
+  <meta property="og:description" content="Telegram-боты, парсеры, дашборды и видео-пайплайны. Беру задачу целиком — от обсуждения до запуска." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://bottk123-ctrl.github.io/portfolio/" />
   <meta property="og:image" content="https://bottk123-ctrl.github.io/portfolio/assets/content-analyzer.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="750" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:locale:alternate" content="en_US" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@600&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav__inner">
-      <a class="brand" href="#top">Romanchik<span class="dot">.</span></a>
-      <nav class="nav__links">
+  <a class="skip" href="#main" data-ru="Перейти к содержанию" data-en="Skip to content">Перейти к содержанию</a>
+
+  <div class="layout">
+    <aside class="rail">
+      <div class="rail__head">
+        <div>
+          <a class="brand" href="#top" translate="no">Romanchik<span class="brand__dot">.</span></a>
+          <p class="rail__role" data-ru="Python-разработчик, Минск" data-en="Python developer, Minsk">Python-разработчик, Минск</p>
+        </div>
+        <button id="langToggle" class="lang" type="button" aria-label="Switch to English">EN</button>
+      </div>
+
+      <nav class="rail__nav">
         <a href="#services" data-ru="Услуги" data-en="Services">Услуги</a>
         <a href="#work" data-ru="Проекты" data-en="Work">Проекты</a>
         <a href="#stack" data-ru="Стек" data-en="Stack">Стек</a>
+        <a href="#process" data-ru="Как я работаю" data-en="How I work">Как я работаю</a>
         <a href="#contact" data-ru="Контакты" data-en="Contact">Контакты</a>
       </nav>
-      <button id="langToggle" class="lang" type="button" aria-label="Switch language">EN</button>
-    </div>
-  </header>
 
-  <main id="top">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="container hero__inner">
-        <p class="eyebrow">
-          <span data-ru="Python-разработчик · Автоматизация" data-en="Python Developer · Automation">Python-разработчик · Автоматизация</span>
+      <div class="rail__foot">
+        <p class="rail__status">
+          <span class="dot" aria-hidden="true"></span>
+          <span data-ru="Открыт к заказам" data-en="Open to work">Открыт к заказам</span>
         </p>
-        <h1 data-ru="Создаю инструменты, которые убирают ручную работу"
-            data-en="I build tools that remove manual work">Создаю инструменты, которые убирают ручную работу</h1>
-        <p class="lead"
-           data-ru="Telegram-боты, парсеры, дашборды и видео-пайплайны на FFmpeg — от идеи до рабочего продукта. Открыт к фрилансу и заказам."
-           data-en="Telegram bots, scrapers, data dashboards and FFmpeg video pipelines — from idea to a working product. Open to freelance work.">
-          Telegram-боты, парсеры, дашборды и видео-пайплайны на FFmpeg — от идеи до рабочего продукта. Открыт к фрилансу и заказам.
-        </p>
-        <div class="cta">
-          <a class="btn btn--primary" href="https://t.me/KiIIrne" target="_blank" rel="noopener">
-            <span data-ru="Написать в Telegram" data-en="Message on Telegram">Написать в Telegram</span>
-          </a>
-          <a class="btn" href="https://github.com/bottk123-ctrl" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn btn--ghost" href="mailto:bottiktik123@gmail.com">Email</a>
-        </div>
-        <ul class="stats">
-          <li>
-            <strong>4</strong>
-            <span data-ru="open-source проекта" data-en="open-source projects">open-source проекта</span>
-          </li>
-          <li>
-            <strong>10+</strong>
-            <span data-ru="технологий в стеке" data-en="technologies in stack">технологий в стеке</span>
-          </li>
-          <li>
-            <strong>24h</strong>
-            <span data-ru="среднее время ответа" data-en="average response time">среднее время ответа</span>
-          </li>
+        <ul class="rail__contacts">
+          <li><a href="https://t.me/KiIIrne" target="_blank" rel="noopener">Telegram <span translate="no">@KiIIrne</span></a></li>
+          <li><a href="https://github.com/bottk123-ctrl" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="mailto:bottiktik123@gmail.com">bottiktik123@gmail.com</a></li>
         </ul>
       </div>
-    </section>
+    </aside>
 
-    <!-- SERVICES -->
-    <section id="services" class="section">
-      <div class="container">
-        <header class="section__head">
-          <h2 data-ru="Услуги" data-en="Services">Услуги</h2>
-          <p data-ru="Беру задачу «под ключ»: от идеи и прототипа до готового решения и поддержки."
-             data-en="End-to-end delivery: from idea and prototype to a finished solution and support.">
-            Беру задачу «под ключ»: от идеи и прототипа до готового решения и поддержки.
+    <div class="page">
+      <main id="main">
+        <!-- HERO -->
+        <section class="hero" id="top">
+          <h1 data-ru="Вы описываете рутину — я делаю инструмент, который её убирает."
+              data-en="You describe the routine. I build the tool that removes it.">Вы описываете рутину — я делаю инструмент, который её убирает.</h1>
+          <p class="lead"
+             data-ru="Telegram-боты, парсеры, дашборды и видео-пайплайны на Python. Беру задачу целиком: разбираю, делаю, запускаю и остаюсь на связи после сдачи."
+             data-en="Telegram bots, scrapers, dashboards and video pipelines in Python. I take the whole task: scope, build, launch and stay available after delivery.">
+            Telegram-боты, парсеры, дашборды и видео-пайплайны на Python. Беру задачу целиком: разбираю, делаю, запускаю и остаюсь на связи после сдачи.
           </p>
-        </header>
-
-        <div class="grid grid--services">
-          <article class="card">
-            <div class="card__icon">🤖</div>
-            <h3 data-ru="Telegram-боты" data-en="Telegram bots">Telegram-боты</h3>
-            <p data-ru="Магазины, заявки, оплата, рассылки, админ-панель, интеграция с Google Sheets."
-               data-en="Shops, requests, payments, broadcasts, admin panel, Google Sheets integration.">
-              Магазины, заявки, оплата, рассылки, админ-панель, интеграция с Google Sheets.
-            </p>
-            <span class="price" data-ru="от $80" data-en="from $80">от $80</span>
-          </article>
-
-          <article class="card">
-            <div class="card__icon">⚙️</div>
-            <h3 data-ru="Автоматизация и парсеры" data-en="Automation & scrapers">Автоматизация и парсеры</h3>
-            <p data-ru="Сбор данных, автоотчёты, обработка Excel/CSV, регулярные задачи по расписанию."
-               data-en="Data collection, auto-reports, Excel/CSV processing, scheduled recurring tasks.">
-              Сбор данных, автоотчёты, обработка Excel/CSV, регулярные задачи по расписанию.
-            </p>
-            <span class="price" data-ru="от $50" data-en="from $50">от $50</span>
-          </article>
-
-          <article class="card">
-            <div class="card__icon">📊</div>
-            <h3 data-ru="Дашборды и аналитика" data-en="Dashboards & analytics">Дашборды и аналитика</h3>
-            <p data-ru="Веб-панели на Streamlit с KPI, графиками Plotly и выгрузкой данных."
-               data-en="Streamlit web panels with KPIs, Plotly charts and data export.">
-              Веб-панели на Streamlit с KPI, графиками Plotly и выгрузкой данных.
-            </p>
-            <span class="price" data-ru="от $100" data-en="from $100">от $100</span>
-          </article>
-
-          <article class="card">
-            <div class="card__icon">🎬</div>
-            <h3 data-ru="Видео-пайплайны" data-en="Video pipelines">Видео-пайплайны</h3>
-            <p data-ru="Авто-сборка вертикальных видео для TikTok/Shorts/Reels: клипы, субтитры, озвучка, FFmpeg."
-               data-en="Auto-generated vertical videos for TikTok/Shorts/Reels: clips, subtitles, voice-over, FFmpeg.">
-              Авто-сборка вертикальных видео для TikTok/Shorts/Reels: клипы, субтитры, озвучка, FFmpeg.
-            </p>
-            <span class="price" data-ru="от $70" data-en="from $70">от $70</span>
-          </article>
-
-          <article class="card">
-            <div class="card__icon">🖥️</div>
-            <h3 data-ru="Десктоп-приложения" data-en="Desktop apps">Десктоп-приложения</h3>
-            <p data-ru="Windows-приложения на Python с GUI и сборкой в .exe (CustomTkinter + PyInstaller)."
-               data-en="Windows apps in Python with a GUI and .exe build (CustomTkinter + PyInstaller).">
-              Windows-приложения на Python с GUI и сборкой в .exe (CustomTkinter + PyInstaller).
-            </p>
-            <span class="price" data-ru="от $60" data-en="from $60">от $60</span>
-          </article>
-
-          <article class="card">
-            <div class="card__icon">🔌</div>
-            <h3 data-ru="Интеграции и API" data-en="Integrations & APIs">Интеграции и API</h3>
-            <p data-ru="OAuth 2.0, REST API, подключение сервисов друг к другу и к вашей системе."
-               data-en="OAuth 2.0, REST APIs, connecting services to each other and to your system.">
-              OAuth 2.0, REST API, подключение сервисов друг к другу и к вашей системе.
-            </p>
-            <span class="price" data-ru="от $90" data-en="from $90">от $90</span>
-          </article>
-        </div>
-
-        <p class="note" data-ru="Итоговая цена зависит от объёма. Обсудим задачу — назову точную стоимость и срок."
-           data-en="Final price depends on scope. Let's discuss your task — I'll give an exact quote and timeline.">
-          Итоговая цена зависит от объёма. Обсудим задачу — назову точную стоимость и срок.
-        </p>
-      </div>
-    </section>
-
-    <!-- WORK -->
-    <section id="work" class="section section--alt">
-      <div class="container">
-        <header class="section__head">
-          <h2 data-ru="Проекты" data-en="Work">Проекты</h2>
-          <p data-ru="Open-source проекты, которые можно посмотреть прямо на GitHub."
-             data-en="Open-source projects you can explore right on GitHub.">
-            Open-source проекты, которые можно посмотреть прямо на GitHub.
+          <div class="cta">
+            <a class="btn btn--primary" href="https://t.me/KiIIrne" target="_blank" rel="noopener"
+               data-ru="Написать в Telegram" data-en="Message on Telegram">Написать в Telegram</a>
+            <a class="btn" href="#work" data-ru="Посмотреть проекты" data-en="See projects">Посмотреть проекты</a>
+          </div>
+          <p class="hero__note"
+             data-ru="Отвечаю в течение суток. Пишу на русском и английском."
+             data-en="I reply within a day. I write in Russian and English.">
+            Отвечаю в течение суток. Пишу на русском и английском.
           </p>
-        </header>
 
-        <div class="grid grid--work">
-          <a class="project" href="https://github.com/bottk123-ctrl/content-analyzer" target="_blank" rel="noopener">
-            <div class="project__shot">
-              <img src="assets/content-analyzer.jpg" alt="Content Analytics Dashboard — Streamlit" width="1200" height="750" loading="lazy" />
+          <div class="flow">
+            <div class="flow__step">
+              <span class="flow__k" data-ru="Рутина" data-en="Routine">Рутина</span>
+              <p class="flow__v" data-ru="заявки, таблицы, файлы, монтаж" data-en="requests, spreadsheets, files, video editing">заявки, таблицы, файлы, монтаж</p>
             </div>
-            <div class="project__top">
-              <h3>content-analyzer</h3>
-              <span class="project__arrow">↗</span>
+            <span class="flow__arrow" aria-hidden="true">→</span>
+            <div class="flow__step flow__step--tool">
+              <span class="flow__k" data-ru="Инструмент" data-en="Tool">Инструмент</span>
+              <p class="flow__v" data-ru="бот, скрипт или приложение на Python" data-en="a bot, script or app in Python">бот, скрипт или приложение на Python</p>
             </div>
-            <p class="project__desc" data-ru="Дашборд аналитики YouTube/TikTok: вход через Google OAuth 2.0, YouTube Data API v3, зашифрованные токены, графики Plotly."
-               data-en="YouTube/TikTok analytics dashboard: Google OAuth 2.0 sign-in, YouTube Data API v3, encrypted tokens, Plotly charts.">
-              Дашборд аналитики YouTube/TikTok: вход через Google OAuth 2.0, YouTube Data API v3, зашифрованные токены, графики Plotly.
-            </p>
-            <p class="project__result">
-              <span class="project__result-mark" aria-hidden="true">→</span>
-              <span data-ru="Экономит часы ручной работы: KPI, графики просмотров и топ-видео в одном окне."
-                    data-en="Saves hours of manual work: KPIs, view charts and top videos in one dashboard.">Экономит часы ручной работы: KPI, графики просмотров и топ-видео в одном окне.</span>
-            </p>
-            <div class="tags">
-              <span>Python</span><span>Streamlit</span><span>OAuth 2.0</span><span>SQLAlchemy</span>
+            <span class="flow__arrow" aria-hidden="true">→</span>
+            <div class="flow__step">
+              <span class="flow__k" data-ru="Результат" data-en="Result">Результат</span>
+              <p class="flow__v" data-ru="работает само, без вашего участия" data-en="runs on its own, without you">работает само, без вашего участия</p>
             </div>
-          </a>
+          </div>
+        </section>
 
-          <a class="project" href="https://github.com/bottk123-ctrl/TikTok-Movie-Cutter" target="_blank" rel="noopener">
-            <div class="project__shot">
-              <img src="assets/tiktok-movie-cutter.jpg" alt="TikTok Movie Cutter — GUI" width="1200" height="750" loading="lazy" />
-            </div>
-            <div class="project__top">
-              <h3>TikTok-Movie-Cutter</h3>
-              <span class="project__arrow">↗</span>
-            </div>
-            <p class="project__desc" data-ru="Пайплайн вертикальных видео: клипы, нейроозвучка (Qwen3-TTS), субтитры Whisper, зум и рендер в FFmpeg, GUI и .exe."
-               data-en="Vertical video pipeline: clips, neural voice-over (Qwen3-TTS), Whisper subtitles, zoom and FFmpeg render, GUI and .exe.">
-              Пайплайн вертикальных видео: клипы, нейроозвучка (Qwen3-TTS), субтитры Whisper, зум и рендер в FFmpeg, GUI и .exe.
+        <!-- SERVICES -->
+        <section class="section" id="services">
+          <header class="section__head">
+            <h2 data-ru="Услуги и цены" data-en="Services &amp; pricing">Услуги и цены</h2>
+            <p data-ru="Цены ниже — стартовые. Точную стоимость и срок назову после короткого обсуждения задачи."
+               data-en="Prices below are starting points. I’ll give an exact quote and timeline after a short chat about the task.">
+              Цены ниже — стартовые. Точную стоимость и срок назову после короткого обсуждения задачи.
             </p>
-            <p class="project__result">
-              <span class="project__result-mark" aria-hidden="true">→</span>
-              <span data-ru="Превращает фильм в готовый вертикальный ролик: нарезка, субтитры, озвучка и рендер без ручного монтажа."
-                    data-en="Turns a movie into a ready vertical clip: cutting, subtitles, voice-over and render with no manual editing.">Превращает фильм в готовый вертикальный ролик: нарезка, субтитры, озвучка и рендер без ручного монтажа.</span>
-            </p>
-            <div class="tags">
-              <span>Python</span><span>FFmpeg</span><span>Whisper</span><span>CustomTkinter</span>
-            </div>
-          </a>
+          </header>
 
-          <a class="project" href="https://github.com/bottk123-ctrl/file-organizer" target="_blank" rel="noopener">
-            <div class="project__shot">
-              <img src="assets/file-organizer.jpg" alt="File Organizer — GUI" width="1200" height="750" loading="lazy" />
-            </div>
-            <div class="project__top">
-              <h3>file-organizer</h3>
-              <span class="project__arrow">↗</span>
-            </div>
-            <p class="project__desc" data-ru="Десктоп-приложение для авто-сортировки файлов по категориям: предпросмотр, отмена операции, сборка в .exe."
-               data-en="Desktop app that auto-sorts files into categories: preview, undo, and a .exe build.">
-              Десктоп-приложение для авто-сортировки файлов по категориям: предпросмотр, отмена операции, сборка в .exe.
-            </p>
-            <p class="project__result">
-              <span class="project__result-mark" aria-hidden="true">→</span>
-              <span data-ru="Разбирает завал файлов по папкам за пару кликов — с предпросмотром и кнопкой «Отменить»."
-                    data-en="Clears a messy folder into categories in a couple of clicks — with a preview and one-click Undo.">Разбирает завал файлов по папкам за пару кликов — с предпросмотром и кнопкой «Отменить».</span>
-            </p>
-            <div class="tags">
-              <span>Python</span><span>CustomTkinter</span><span>PyInstaller</span>
-            </div>
-          </a>
+          <ul class="pricelist">
+            <li class="pricelist__row">
+              <div>
+                <h3 data-ru="Telegram-боты" data-en="Telegram bots">Telegram-боты</h3>
+                <p data-ru="Магазины, заявки, оплата, рассылки, админ-панель, интеграция с Google Sheets."
+                   data-en="Shops, requests, payments, broadcasts, admin panel, Google Sheets integration.">
+                  Магазины, заявки, оплата, рассылки, админ-панель, интеграция с Google Sheets.
+                </p>
+              </div>
+              <span class="pricelist__price" data-ru="от $80" data-en="from $80">от $80</span>
+            </li>
+            <li class="pricelist__row">
+              <div>
+                <h3 data-ru="Автоматизация и парсеры" data-en="Automation &amp; scrapers">Автоматизация и парсеры</h3>
+                <p data-ru="Сбор данных, автоотчёты, обработка Excel/CSV, регулярные задачи по расписанию."
+                   data-en="Data collection, auto-reports, Excel/CSV processing, scheduled recurring tasks.">
+                  Сбор данных, автоотчёты, обработка Excel/CSV, регулярные задачи по расписанию.
+                </p>
+              </div>
+              <span class="pricelist__price" data-ru="от $50" data-en="from $50">от $50</span>
+            </li>
+            <li class="pricelist__row">
+              <div>
+                <h3 data-ru="Дашборды и аналитика" data-en="Dashboards &amp; analytics">Дашборды и аналитика</h3>
+                <p data-ru="Веб-панели на Streamlit с KPI, графиками Plotly и выгрузкой данных."
+                   data-en="Streamlit web panels with KPIs, Plotly charts and data export.">
+                  Веб-панели на Streamlit с KPI, графиками Plotly и выгрузкой данных.
+                </p>
+              </div>
+              <span class="pricelist__price" data-ru="от $100" data-en="from $100">от $100</span>
+            </li>
+            <li class="pricelist__row">
+              <div>
+                <h3 data-ru="Видео-пайплайны" data-en="Video pipelines">Видео-пайплайны</h3>
+                <p data-ru="Авто-сборка вертикальных видео для TikTok/Shorts/Reels: клипы, субтитры, озвучка, FFmpeg."
+                   data-en="Auto-generated vertical videos for TikTok/Shorts/Reels: clips, subtitles, voice-over, FFmpeg.">
+                  Авто-сборка вертикальных видео для TikTok/Shorts/Reels: клипы, субтитры, озвучка, FFmpeg.
+                </p>
+              </div>
+              <span class="pricelist__price" data-ru="от $70" data-en="from $70">от $70</span>
+            </li>
+            <li class="pricelist__row">
+              <div>
+                <h3 data-ru="Десктоп-приложения" data-en="Desktop apps">Десктоп-приложения</h3>
+                <p data-ru="Windows-приложения на Python с GUI и сборкой в .exe (CustomTkinter + PyInstaller)."
+                   data-en="Windows apps in Python with a GUI and .exe build (CustomTkinter + PyInstaller).">
+                  Windows-приложения на Python с GUI и сборкой в .exe (CustomTkinter + PyInstaller).
+                </p>
+              </div>
+              <span class="pricelist__price" data-ru="от $60" data-en="from $60">от $60</span>
+            </li>
+            <li class="pricelist__row">
+              <div>
+                <h3 data-ru="Интеграции и API" data-en="Integrations &amp; APIs">Интеграции и API</h3>
+                <p data-ru="OAuth 2.0, REST API, подключение сервисов друг к другу и к вашей системе."
+                   data-en="OAuth 2.0, REST APIs, connecting services to each other and to your system.">
+                  OAuth 2.0, REST API, подключение сервисов друг к другу и к вашей системе.
+                </p>
+              </div>
+              <span class="pricelist__price" data-ru="от $90" data-en="from $90">от $90</span>
+            </li>
+          </ul>
+        </section>
 
-          <a class="project" href="https://github.com/bottk123-ctrl/chrome-focus-mode" target="_blank" rel="noopener">
-            <div class="project__shot">
-              <img src="assets/chrome-focus-mode.jpg" alt="Focus Mode — попап расширения Chrome" width="1200" height="750" loading="lazy" />
-            </div>
-            <div class="project__top">
-              <h3>chrome-focus-mode</h3>
-              <span class="project__arrow">↗</span>
-            </div>
-            <p class="project__desc" data-ru="Расширение Chrome (Manifest V3), которое блокирует отвлекающие сайты во время сессии фокуса."
-               data-en="Chrome extension (Manifest V3) that blocks distracting sites during focus sessions.">
-              Расширение Chrome (Manifest V3), которое блокирует отвлекающие сайты во время сессии фокуса.
+        <!-- WORK -->
+        <section class="section" id="work">
+          <header class="section__head">
+            <h2 data-ru="Проекты" data-en="Work">Проекты</h2>
+            <p data-ru="Четыре open-source проекта. Код открыт на GitHub, а у content-analyzer есть живое демо."
+               data-en="Four open-source projects. The code is on GitHub, and content-analyzer has a live demo.">
+              Четыре open-source проекта. Код открыт на GitHub, а у content-analyzer есть живое демо.
             </p>
-            <p class="project__result">
-              <span class="project__result-mark" aria-hidden="true">→</span>
-              <span data-ru="Блокирует отвлекающие сайты на время сессии фокуса: таймер, пресеты и список исключений."
-                    data-en="Blocks distracting sites during a focus session: timer, presets and an exception list.">Блокирует отвлекающие сайты на время сессии фокуса: таймер, пресеты и список исключений.</span>
-            </p>
-            <div class="tags">
-              <span>JavaScript</span><span>Manifest V3</span><span>Chrome API</span>
+          </header>
+
+          <article class="project project--feature">
+            <figure class="project__shot">
+              <img src="assets/content-analyzer.jpg" width="1200" height="750" loading="lazy"
+                   data-ru-alt="Дашборд content-analyzer: KPI-карточки, график просмотров и топ-видео"
+                   data-en-alt="content-analyzer dashboard: KPI cards, views chart and top videos"
+                   alt="Дашборд content-analyzer: KPI-карточки, график просмотров и топ-видео" />
+            </figure>
+            <div class="project__body">
+              <h3 class="project__name">
+                <a class="project__link" href="https://github.com/bottk123-ctrl/content-analyzer" target="_blank" rel="noopener" translate="no">content-analyzer</a>
+              </h3>
+              <p class="project__desc"
+                 data-ru="Дашборд аналитики YouTube/TikTok: вход через Google OAuth 2.0, YouTube Data API v3, зашифрованные токены, графики Plotly."
+                 data-en="YouTube/TikTok analytics dashboard: Google OAuth 2.0 sign-in, YouTube Data API v3, encrypted tokens, Plotly charts.">
+                Дашборд аналитики YouTube/TikTok: вход через Google OAuth 2.0, YouTube Data API v3, зашифрованные токены, графики Plotly.
+              </p>
+              <p class="project__outcome"
+                 data-ru="Экономит часы ручной работы: KPI, графики просмотров и топ-видео в одном окне."
+                 data-en="Saves hours of manual work: KPIs, view charts and top videos in one dashboard.">
+                Экономит часы ручной работы: KPI, графики просмотров и топ-видео в одном окне.
+              </p>
+              <a class="project__demo" href="https://content-analyzer-bottk.streamlit.app/" target="_blank" rel="noopener"
+                 data-ru="Открыть живое демо" data-en="Open live demo">Открыть живое демо</a>
+              <p class="project__stack" translate="no">Python, Streamlit, OAuth 2.0, SQLAlchemy</p>
             </div>
-          </a>
-        </div>
-      </div>
-    </section>
+          </article>
 
-    <!-- STACK -->
-    <section id="stack" class="section">
-      <div class="container">
-        <header class="section__head">
-          <h2 data-ru="Стек" data-en="Stack">Стек</h2>
-          <p data-ru="Инструменты, с которыми работаю каждый день."
-             data-en="Tools I work with every day.">
-            Инструменты, с которыми работаю каждый день.
-          </p>
-        </header>
-        <div class="chips">
-          <span>Python</span><span>FastAPI</span><span>Streamlit</span><span>SQLAlchemy</span>
-          <span>PostgreSQL</span><span>SQLite</span><span>OAuth 2.0</span><span>REST API</span>
-          <span>FFmpeg</span><span>Whisper</span><span>Qwen3-TTS</span><span>yt-dlp</span>
-          <span>CustomTkinter</span><span>PyInstaller</span><span>Docker</span><span>Git</span>
-          <span>Pandas</span><span>Plotly</span><span>JavaScript</span><span>Chrome Extensions</span>
-        </div>
-      </div>
-    </section>
+          <ul class="worklist">
+            <li class="workrow">
+              <figure class="workrow__shot">
+                <img src="assets/tiktok-movie-cutter.jpg" width="1200" height="750" loading="lazy"
+                     data-ru-alt="Окно TikTok Movie Cutter: запрос фильма, озвучка и кнопка генерации видео"
+                     data-en-alt="TikTok Movie Cutter window: movie query, voice-over and generate button"
+                     alt="Окно TikTok Movie Cutter: запрос фильма, озвучка и кнопка генерации видео" />
+              </figure>
+              <div class="workrow__body">
+                <h3 class="workrow__name">
+                  <a class="workrow__link" href="https://github.com/bottk123-ctrl/TikTok-Movie-Cutter" target="_blank" rel="noopener" translate="no">TikTok-Movie-Cutter</a>
+                </h3>
+                <p class="workrow__desc"
+                   data-ru="Пайплайн вертикальных видео: клипы, нейроозвучка (Qwen3-TTS), субтитры Whisper, зум и рендер в FFmpeg, GUI и .exe."
+                   data-en="Vertical video pipeline: clips, neural voice-over (Qwen3-TTS), Whisper subtitles, zoom and FFmpeg render, GUI and .exe.">
+                  Пайплайн вертикальных видео: клипы, нейроозвучка (Qwen3-TTS), субтитры Whisper, зум и рендер в FFmpeg, GUI и .exe.
+                </p>
+                <p class="workrow__outcome"
+                   data-ru="Превращает фильм в готовый вертикальный ролик: нарезка, субтитры, озвучка и рендер без ручного монтажа."
+                   data-en="Turns a movie into a ready vertical clip: cutting, subtitles, voice-over and render with no manual editing.">
+                  Превращает фильм в готовый вертикальный ролик: нарезка, субтитры, озвучка и рендер без ручного монтажа.
+                </p>
+                <p class="workrow__stack" translate="no">Python, FFmpeg, Whisper, CustomTkinter</p>
+              </div>
+            </li>
 
-    <!-- PROCESS -->
-    <section class="section section--alt">
-      <div class="container">
-        <header class="section__head">
-          <h2 data-ru="Как я работаю" data-en="How I work">Как я работаю</h2>
-        </header>
-        <div class="grid grid--steps">
-          <div class="step">
-            <span class="step__num">01</span>
-            <h3 data-ru="Обсуждаем задачу" data-en="We discuss the task">Обсуждаем задачу</h3>
-            <p data-ru="Разбираем цель, объём и сроки. Фиксируем цену до старта."
-               data-en="We clarify the goal, scope and timeline. The price is fixed before we start.">
-              Разбираем цель, объём и сроки. Фиксируем цену до старта.
+            <li class="workrow">
+              <figure class="workrow__shot">
+                <img src="assets/file-organizer.jpg" width="1200" height="750" loading="lazy"
+                     data-ru-alt="Окно File Organizer: список файлов и папок, в которые они переедут"
+                     data-en-alt="File Organizer window: list of files and their target folders"
+                     alt="Окно File Organizer: список файлов и папок, в которые они переедут" />
+              </figure>
+              <div class="workrow__body">
+                <h3 class="workrow__name">
+                  <a class="workrow__link" href="https://github.com/bottk123-ctrl/file-organizer" target="_blank" rel="noopener" translate="no">file-organizer</a>
+                </h3>
+                <p class="workrow__desc"
+                   data-ru="Десктоп-приложение для авто-сортировки файлов по категориям: предпросмотр, отмена операции, сборка в .exe."
+                   data-en="Desktop app that auto-sorts files into categories: preview, undo, and a .exe build.">
+                  Десктоп-приложение для авто-сортировки файлов по категориям: предпросмотр, отмена операции, сборка в .exe.
+                </p>
+                <p class="workrow__outcome"
+                   data-ru="Разбирает завал файлов по папкам за пару кликов — с предпросмотром и кнопкой «Отменить»."
+                   data-en="Clears a messy folder into categories in a couple of clicks — with a preview and one-click Undo.">
+                  Разбирает завал файлов по папкам за пару кликов — с предпросмотром и кнопкой «Отменить».
+                </p>
+                <p class="workrow__stack" translate="no">Python, CustomTkinter, PyInstaller</p>
+              </div>
+            </li>
+
+            <li class="workrow">
+              <figure class="workrow__shot">
+                <img src="assets/chrome-focus-mode.jpg" width="1200" height="750" loading="lazy"
+                     data-ru-alt="Попап расширения Focus Mode: таймер, кнопки запуска и список исключений"
+                     data-en-alt="Focus Mode extension popup: timer, start buttons and exception list"
+                     alt="Попап расширения Focus Mode: таймер, кнопки запуска и список исключений" />
+              </figure>
+              <div class="workrow__body">
+                <h3 class="workrow__name">
+                  <a class="workrow__link" href="https://github.com/bottk123-ctrl/chrome-focus-mode" target="_blank" rel="noopener" translate="no">chrome-focus-mode</a>
+                </h3>
+                <p class="workrow__desc"
+                   data-ru="Расширение Chrome (Manifest V3), которое блокирует отвлекающие сайты во время сессии фокуса."
+                   data-en="Chrome extension (Manifest V3) that blocks distracting sites during focus sessions.">
+                  Расширение Chrome (Manifest V3), которое блокирует отвлекающие сайты во время сессии фокуса.
+                </p>
+                <p class="workrow__outcome"
+                   data-ru="Сессия фокуса запускается в два клика — таймер, пресеты и список исключений."
+                   data-en="A focus session starts in two clicks — timer, presets and an exception list.">
+                  Сессия фокуса запускается в два клика — таймер, пресеты и список исключений.
+                </p>
+                <p class="workrow__stack" translate="no">JavaScript, Manifest V3, Chrome API</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- STACK -->
+        <section class="section" id="stack">
+          <header class="section__head">
+            <h2 data-ru="Стек" data-en="Stack">Стек</h2>
+            <p data-ru="Инструменты, с которыми работаю каждый день."
+               data-en="Tools I work with every day.">
+              Инструменты, с которыми работаю каждый день.
+            </p>
+          </header>
+          <dl class="stack">
+            <div class="stack__group">
+              <dt data-ru="Бэкенд и данные" data-en="Backend &amp; data">Бэкенд и данные</dt>
+              <dd translate="no">Python, FastAPI, SQLAlchemy, PostgreSQL, SQLite, Pandas</dd>
+            </div>
+            <div class="stack__group">
+              <dt data-ru="Интерфейсы" data-en="Interfaces">Интерфейсы</dt>
+              <dd translate="no">Streamlit, Plotly, CustomTkinter, JavaScript, Chrome Extensions</dd>
+            </div>
+            <div class="stack__group">
+              <dt data-ru="Видео и медиа" data-en="Video &amp; media">Видео и медиа</dt>
+              <dd translate="no">FFmpeg, Whisper, Qwen3-TTS, yt-dlp</dd>
+            </div>
+            <div class="stack__group">
+              <dt data-ru="Интеграции и инфраструктура" data-en="Integrations &amp; infrastructure">Интеграции и инфраструктура</dt>
+              <dd translate="no">OAuth 2.0, REST API, Docker, Git</dd>
+            </div>
+          </dl>
+        </section>
+
+        <!-- PROCESS -->
+        <section class="section" id="process">
+          <header class="section__head">
+            <h2 data-ru="Как я работаю" data-en="How I work">Как я работаю</h2>
+          </header>
+          <ol class="steps">
+            <li class="step">
+              <span class="step__num" aria-hidden="true">01</span>
+              <h3 data-ru="Обсуждаем задачу" data-en="We discuss the task">Обсуждаем задачу</h3>
+              <p data-ru="Разбираем цель, объём и сроки. Фиксируем цену до старта."
+                 data-en="We clarify the goal, scope and timeline. The price is fixed before we start.">
+                Разбираем цель, объём и сроки. Фиксируем цену до старта.
+              </p>
+            </li>
+            <li class="step">
+              <span class="step__num" aria-hidden="true">02</span>
+              <h3 data-ru="Делаю и показываю" data-en="I build and show">Делаю и показываю</h3>
+              <p data-ru="Работаю итерациями и показываю прогресс — вы видите результат до финала."
+                 data-en="I work in iterations and show progress — you see results before the finish.">
+                Работаю итерациями и показываю прогресс — вы видите результат до финала.
+              </p>
+            </li>
+            <li class="step">
+              <span class="step__num" aria-hidden="true">03</span>
+              <h3 data-ru="Сдаю и поддерживаю" data-en="Delivery &amp; support">Сдаю и поддерживаю</h3>
+              <p data-ru="Передаю готовое решение с инструкцией и остаюсь на связи для правок."
+                 data-en="I hand over the finished solution with docs and stay available for fixes.">
+                Передаю готовое решение с инструкцией и остаюсь на связи для правок.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact" id="contact">
+          <div class="contact__panel">
+            <h2 data-ru="Есть задача? Напишите в Telegram." data-en="Got a task? Message me on Telegram.">Есть задача? Напишите в Telegram.</h2>
+            <p class="contact__lead"
+               data-ru="Отвечаю в течение суток. Опишите задачу — предложу решение и назову цену."
+               data-en="I reply within a day. Describe the task and I’ll suggest a solution and a quote.">
+              Отвечаю в течение суток. Опишите задачу — предложу решение и назову цену.
+            </p>
+            <div class="cta">
+              <a class="btn btn--primary" href="https://t.me/KiIIrne" target="_blank" rel="noopener"
+                 data-ru="Написать в Telegram" data-en="Message on Telegram">Написать в Telegram</a>
+              <a class="btn btn--onink" href="mailto:bottiktik123@gmail.com">bottiktik123@gmail.com</a>
+              <a class="btn btn--onink" href="https://github.com/bottk123-ctrl" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            <p class="contact__pay"
+               data-ru="Оплата: USDT (TRC20) или перевод. Для новых заказов — предоплата 50%."
+               data-en="Payment: USDT (TRC20) or bank transfer. For new orders — 50% upfront.">
+              Оплата: USDT (TRC20) или перевод. Для новых заказов — предоплата 50%.
             </p>
           </div>
-          <div class="step">
-            <span class="step__num">02</span>
-            <h3 data-ru="Делаю и показываю" data-en="I build and show">Делаю и показываю</h3>
-            <p data-ru="Работаю итерациями и показываю прогресс — вы видите результат до финала."
-               data-en="I work in iterations and show progress — you see results before the finish.">
-              Работаю итерациями и показываю прогресс — вы видите результат до финала.
-            </p>
-          </div>
-          <div class="step">
-            <span class="step__num">03</span>
-            <h3 data-ru="Сдаю и поддерживаю" data-en="Delivery & support">Сдаю и поддерживаю</h3>
-            <p data-ru="Передаю готовое решение с инструкцией и остаюсь на связи для правок."
-               data-en="I hand over the finished solution with docs and stay available for fixes.">
-              Передаю готовое решение с инструкцией и остаюсь на связи для правок.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
+        </section>
+      </main>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section contact">
-      <div class="container contact__inner">
-        <h2 data-ru="Есть задача? Давайте обсудим" data-en="Got a task? Let's talk">Есть задача? Давайте обсудим</h2>
-        <p data-ru="Отвечаю в течение суток. Опишите задачу — предложу решение и назову цену."
-           data-en="I reply within a day. Describe your task and I'll suggest a solution and a quote.">
-          Отвечаю в течение суток. Опишите задачу — предложу решение и назову цену.
-        </p>
-        <div class="cta cta--center">
-          <a class="btn btn--primary" href="https://t.me/KiIIrne" target="_blank" rel="noopener">Telegram · @KiIIrne</a>
-          <a class="btn" href="mailto:bottiktik123@gmail.com">bottiktik123@gmail.com</a>
-          <a class="btn btn--ghost" href="https://github.com/bottk123-ctrl" target="_blank" rel="noopener">GitHub</a>
-        </div>
-        <p class="pay"
-           data-ru="Оплата: USDT (TRC20) или перевод. Для новых заказов — предоплата 50%."
-           data-en="Payment: USDT (TRC20) or bank transfer. For new orders — 50% upfront.">
-          Оплата: USDT (TRC20) или перевод. Для новых заказов — предоплата 50%.
-        </p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer__inner">
-      <span>© <span id="year">2026</span> Romanchik</span>
-      <span class="footer__tag" data-ru="⚡ Автоматизирую рутину" data-en="⚡ Automating the boring stuff">⚡ Автоматизирую рутину</span>
+      <footer class="footer">
+        <span>© <span id="year">2026</span> <span translate="no">Romanchik</span></span>
+        <span data-ru="Python-разработчик, Минск" data-en="Python developer, Minsk">Python-разработчик, Минск</span>
+      </footer>
     </div>
-  </footer>
+  </div>
 
   <script src="script.js"></script>
 </body>
