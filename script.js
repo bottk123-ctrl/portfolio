@@ -2,6 +2,11 @@
   "use strict";
 
   var STORAGE_KEY = "portfolio-lang";
+  var THEME_KEY = "portfolio-theme";
+  var THEME_META_COLOR = { light: "#F2F3EE", dark: "#0B1220" };
+  var themeQuery = window.matchMedia
+    ? window.matchMedia("(prefers-color-scheme: dark)")
+    : null;
   var DEFAULT_LANG = "ru";
   var META = {
     ru: {
@@ -132,6 +137,54 @@
     }
 
     refreshMediaLabels(lang);
+    updateThemeToggle();
+  }
+
+  // Explicit choice lives in html[data-theme]; otherwise follow the OS/browser scheme.
+  function effectiveTheme() {
+    var attr = document.documentElement.getAttribute("data-theme");
+    if (attr === "dark" || attr === "light") return attr;
+    return themeQuery && themeQuery.matches ? "dark" : "light";
+  }
+
+  function updateThemeToggle() {
+    var btn = document.getElementById("themeToggle");
+    var theme = effectiveTheme();
+    var next = theme === "dark" ? "light" : "dark";
+    var label;
+    if (currentLang === "ru") {
+      label = next === "dark" ? "Включить тёмную тему" : "Включить светлую тему";
+    } else {
+      label = next === "dark" ? "Switch to dark theme" : "Switch to light theme";
+    }
+    if (btn) {
+      btn.setAttribute("aria-label", label);
+      btn.setAttribute("title", label);
+    }
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", THEME_META_COLOR[theme]);
+  }
+
+  function setupTheme() {
+    var btn = document.getElementById("themeToggle");
+    if (btn) {
+      btn.addEventListener("click", function () {
+        var next = effectiveTheme() === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        try {
+          localStorage.setItem(THEME_KEY, next);
+        } catch (e) {
+          /* storage unavailable */
+        }
+        updateThemeToggle();
+      });
+    }
+    if (themeQuery) {
+      var onSchemeChange = function () { updateThemeToggle(); };
+      if (themeQuery.addEventListener) themeQuery.addEventListener("change", onSchemeChange);
+      else if (themeQuery.addListener) themeQuery.addListener(onSchemeChange);
+    }
+    updateThemeToggle();
   }
 
   function setupVideos() {
@@ -226,5 +279,6 @@
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
+  setupTheme();
   setupVideos();
 })();

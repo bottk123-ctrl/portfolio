@@ -58,6 +58,14 @@ Russian is the default. English can be forced with `?lang=en`; the toggle
 stores the choice in `localStorage` and keeps the URL in sync. Titles and
 meta descriptions for both languages live in `script.js` (`META`).
 
+## Theme
+
+Light and dark palettes live in `styles.css` (`:root` + `html[data-theme="dark"]`).
+The theme follows the OS/browser `prefers-color-scheme` by default; the
+moon/sun button next to the language toggle forces light or dark and stores
+the choice in `localStorage` (`portfolio-theme`). A tiny inline script in
+`<head>` applies the saved theme before first paint.
+
 ## Demo videos
 
 Three project rows (TikTok-Movie-Cutter, file-organizer, chrome-focus-mode) use

@@ -8,7 +8,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://romanchik.online/" />
   <link rel="alternate" type="text/plain" href="llms.txt" title="LLM-friendly site summary" />
-  <meta name="color-scheme" content="light" />
+  <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#F2F3EE" />
   <meta property="og:title" content="Romanchik — Python-разработчик: боты, автоматизация, дашборды" />
   <meta property="og:description" content="Telegram-боты, парсеры, дашборды и видео-пайплайны. Беру задачу целиком — от обсуждения до запуска." />
@@ -33,6 +33,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@600&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem("portfolio-theme");
+        if (theme === "light" || theme === "dark") document.documentElement.setAttribute("data-theme", theme);
+        var dark = theme === "dark" || (theme !== "light" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", dark ? "#0B1220" : "#F2F3EE");
+      } catch (e) { /* storage unavailable */ }
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css" />
   <script type="application/ld+json">
   {
@@ -87,7 +98,13 @@
           <a class="brand" href="#top" translate="no">Romanchik<span class="brand__dot">.</span></a>
           <p class="rail__role" data-ru="Python-разработчик, Минск" data-en="Python developer, Minsk">Python-разработчик, Минск</p>
         </div>
-        <button id="langToggle" class="lang" type="button" aria-label="Switch to English">EN</button>
+        <div class="rail__tools">
+          <button id="themeToggle" class="theme-toggle" type="button" aria-label="Включить тёмную тему" title="Включить тёмную тему">
+            <svg class="theme-toggle__icon theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg class="theme-toggle__icon theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </button>
+          <button id="langToggle" class="lang" type="button" aria-label="Switch to English">EN</button>
+        </div>
       </div>
 
       <nav class="rail__nav">
