@@ -43,6 +43,19 @@
     return nav.indexOf("ru") === 0 || nav.indexOf("be") === 0 ? "ru" : "en";
   }
 
+  // True when the language came from ?lang= or the visitor's own saved choice.
+  // Auto-detection from navigator.language must not change the URL or canonical.
+  function hasExplicitLang() {
+    if (readLangParam()) return true;
+    try {
+      var saved = localStorage.getItem(STORAGE_KEY);
+      if (saved === "ru" || saved === "en") return true;
+    } catch (e) {
+      /* storage unavailable */
+    }
+    return false;
+  }
+
   var canonicalBase = null;
 
   function updateCanonical(lang) {
@@ -80,11 +93,11 @@
     }
   }
 
-  function applyLang(lang) {
+  function applyLang(lang, explicit) {
     currentLang = lang;
     document.documentElement.setAttribute("lang", lang);
     document.documentElement.setAttribute("data-lang", lang);
-    updateCanonical(lang);
+    if (explicit) updateCanonical(lang);
 
     try {
       localStorage.setItem(STORAGE_KEY, lang);
@@ -197,14 +210,15 @@
   }
 
   var current = detectLang();
-  applyLang(current);
-  syncUrl(current);
+  var explicit = hasExplicitLang();
+  applyLang(current, explicit);
+  if (explicit) syncUrl(current);
 
   var toggleBtn = document.getElementById("langToggle");
   if (toggleBtn) {
     toggleBtn.addEventListener("click", function () {
       current = current === "ru" ? "en" : "ru";
-      applyLang(current);
+      applyLang(current, true);
       syncUrl(current);
     });
   }
