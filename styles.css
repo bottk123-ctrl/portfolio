@@ -376,96 +376,10 @@ section[id] { scroll-margin-top: 24px; }
   font-variant-numeric: tabular-nums;
 }
 
-/* WORK — featured project */
-.project {
-  position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-  overflow: hidden;
-  background: var(--sheet);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  transition: border-color 0.15s;
-}
-.project:hover { border-color: var(--line-strong); }
-
-.project__shot {
-  margin: 0;
-  background: #0a1326;
-  border-right: 1px solid var(--line);
-}
-.project__shot img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
-}
-
-.project__body {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 12px;
-  padding: 28px 28px 26px;
-}
-.project__name {
-  margin: 0;
-  font-family: var(--font-mono);
-  font-size: 1.05rem;
-  font-weight: 600;
-}
-.project__link {
-  text-decoration: underline;
-  text-decoration-color: transparent;
-  text-underline-offset: 4px;
-  transition: color 0.15s, text-decoration-color 0.15s;
-}
-.project__link::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-}
-.project:hover .project__link,
-.project__link:focus-visible {
-  color: var(--cobalt);
-  text-decoration-color: var(--cobalt);
-}
-.project__desc {
-  margin: 0;
-  color: var(--ink-2);
-  font-size: 0.97rem;
-}
-.project__outcome {
-  margin: 0;
-  padding-left: 14px;
-  border-left: 3px solid var(--cobalt);
-  font-size: 0.97rem;
-  font-weight: 500;
-  line-height: 1.5;
-}
-.project__demo {
-  position: relative;
-  z-index: 1;
-  color: var(--cobalt);
-  font-size: 0.95rem;
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  transition: color 0.15s;
-}
-.project__demo:hover { color: var(--ink); }
-.project__stack {
-  margin: auto 0 0;
-  padding-top: 8px;
-  color: var(--ink-2);
-  font-size: 0.86rem;
-}
-
-/* WORK — compact rows */
+/* WORK — compact rows (any row unfolds into a wide card on hover) */
 .worklist {
   list-style: none;
-  margin: 20px 0 0;
+  margin: 0;
   padding: 0;
   border-bottom: 1px solid var(--line);
   transition: border-color 0.25s;
@@ -606,9 +520,33 @@ section[id] { scroll-margin-top: 24px; }
   color: var(--ink-2);
   font-size: 0.84rem;
 }
+.workrow__demo {
+  position: relative;
+  z-index: 1;
+  color: var(--cobalt);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition:
+    color 0.15s,
+    height 0.3s cubic-bezier(0.2, 0.7, 0.2, 1),
+    margin 0.3s cubic-bezier(0.2, 0.7, 0.2, 1),
+    opacity 0.25s;
+}
+.workrow__demo:hover { color: var(--ink); }
 
-/* WORK — hovered row unfolds into a featured-style card (desktop pointer) */
+/* WORK — hovered row unfolds into a wide card (desktop pointer) */
 @media (hover: hover) and (pointer: fine) and (min-width: 901px) {
+  /* compact row: the live-demo link collapses so content-analyzer matches the other rows
+     (margin-top -8px cancels the extra flex gap, so the outcome → stack rhythm stays 8px + 2px) */
+  .workrow__demo {
+    height: 0;
+    margin: -8px 0 0;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+  }
   .workrow:hover,
   .workrow:has(:focus-visible) {
     padding: 16px 0;
@@ -633,7 +571,7 @@ section[id] { scroll-margin-top: 24px; }
   }
   .workrow:hover .workrow__shot,
   .workrow:has(:focus-visible) .workrow__shot {
-    /* same 1.15fr : 1fr split as the featured .project card */
+    /* 1.15fr : 1fr split: big screenshot left, body right */
     flex: 0 0 53.4884%;
     border-width: 0 1px 0 0;
     border-color: var(--line);
@@ -653,6 +591,14 @@ section[id] { scroll-margin-top: 24px; }
   .workrow:has(:focus-visible) .workrow__stack {
     margin-top: auto;
     padding-top: 8px;
+  }
+  .workrow:hover .workrow__demo,
+  .workrow:has(:focus-visible) .workrow__demo {
+    height: 1.6em;
+    margin: 0;
+    overflow: visible;
+    opacity: 1;
+    pointer-events: auto;
   }
 }
 
@@ -794,15 +740,6 @@ section[id] { scroll-margin-top: 24px; }
 }
 
 @media (max-width: 900px) {
-  .project { grid-template-columns: minmax(0, 1fr); }
-  .project__shot {
-    aspect-ratio: 16 / 10;
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
-  }
-  .project__body { padding: 22px 22px 22px; }
-  .project__stack { margin-top: 4px; }
-
   .workrow__card {
     flex-direction: column;
     align-items: stretch;

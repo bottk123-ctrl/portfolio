@@ -49,7 +49,8 @@ All texts live in `index.html`. Each translatable element carries both languages
 
 Images use `data-ru-alt` / `data-en-alt` for the translated `alt` text.
 Add or remove services in the `<ul class="pricelist">` list and projects in
-`<article class="project">` / `<ul class="worklist">` blocks.
+the `<ul class="worklist">` list (one `<li class="workrow">` per project; rows
+unfold into cards on hover).
 
 ## Language
 
@@ -59,8 +60,9 @@ meta descriptions for both languages live in `script.js` (`META`).
 
 ## Demo videos
 
-The three compact project rows use muted looping MP4 previews (960x600, H.264,
-no audio) with the JPG stills as `poster`:
+Three project rows (TikTok-Movie-Cutter, file-organizer, chrome-focus-mode) use
+muted looping MP4 previews (960x600, H.264, no audio) with the JPG stills as
+`poster`; content-analyzer uses the still `assets/content-analyzer.jpg`:
 
 - `assets/file-organizer.mp4` — real app run: pick folder → preview → sort → undo
 - `assets/tiktok-movie-cutter.mp4` — real GUI: fill the task form
