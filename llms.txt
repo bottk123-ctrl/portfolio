@@ -1,0 +1,44 @@
+# Romanchik — Python-разработчик (портфолио)
+
+> Портфолио фриланс-разработчика из Минска: Telegram-боты, парсеры, дашборды и видео-пайплайны на Python. Беру задачу целиком — от обсуждения до запуска. Отвечаю в течение суток, пишу на русском и английском.
+
+Сайт: https://bottk123-ctrl.github.io/portfolio/
+English version: https://bottk123-ctrl.github.io/portfolio/?lang=en
+
+## Услуги и стартовые цены
+
+- [Telegram-боты](https://bottk123-ctrl.github.io/portfolio/#services) — от $80: магазины, заявки, оплата, рассылки, админ-панель, интеграция с Google Sheets.
+- [Автоматизация и парсеры](https://bottk123-ctrl.github.io/portfolio/#services) — от $50: сбор данных, автоотчёты, обработка Excel/CSV, задачи по расписанию.
+- [Дашборды и аналитика](https://bottk123-ctrl.github.io/portfolio/#services) — от $100: веб-панели на Streamlit с KPI, графиками Plotly и выгрузкой данных.
+- [Видео-пайплайны](https://bottk123-ctrl.github.io/portfolio/#services) — от $70: вертикальные видео для TikTok/Shorts/Reels — клипы, субтитры, озвучка, FFmpeg.
+- [Десктоп-приложения](https://bottk123-ctrl.github.io/portfolio/#services) — от $60: Windows-приложения на Python с GUI и сборкой в .exe (CustomTkinter + PyInstaller).
+- [Интеграции и API](https://bottk123-ctrl.github.io/portfolio/#services) — от $90: OAuth 2.0, REST API, подключение сервисов друг к другу.
+
+## Проекты (open source)
+
+- [content-analyzer](https://github.com/bottk123-ctrl/content-analyzer) — дашборд аналитики YouTube/TikTok: Google OAuth 2.0, YouTube Data API v3, графики Plotly. [Живое демо](https://content-analyzer-bottk.streamlit.app/).
+- [TikTok-Movie-Cutter](https://github.com/bottk123-ctrl/TikTok-Movie-Cutter) — пайплайн вертикальных видео: клипы, нейроозвучка (Qwen3-TTS), субтитры Whisper, зум, рендер FFmpeg, GUI и .exe.
+- [file-organizer](https://github.com/bottk123-ctrl/file-organizer) — десктоп-приложение для авто-сортировки файлов по категориям: предпросмотр, отмена операции, .exe.
+- [chrome-focus-mode](https://github.com/bottk123-ctrl/chrome-focus-mode) — расширение Chrome (Manifest V3), блокирует отвлекающие сайты во время сессии фокуса.
+- [bj-counter](https://github.com/bottk123-ctrl/bj-counter) — тренажёр карточного счёта в блэкджеке и симулятор бота: Hi-Lo/KO/Zen, Illustrious 18, Kelly betting, риск руина, Tkinter GUI.
+
+## Стек
+
+Python, FastAPI, SQLAlchemy, PostgreSQL, SQLite, Pandas, Streamlit, Plotly, CustomTkinter, JavaScript, Chrome Extensions, FFmpeg, Whisper, Qwen3-TTS, yt-dlp, OAuth 2.0, REST API, Docker, Git.
+
+## Как я работаю
+
+1. Обсуждаем задачу — цель, объём и сроки; цена фиксируется до старта.
+2. Делаю и показываю — работаю итерациями, прогресс виден до финала.
+3. Сдаю и поддерживаю — передаю решение с инструкцией и остаюсь на связи для правок.
+
+## Контакты
+
+- Telegram: https://t.me/KiIIrne
+- Email: bottiktik123@gmail.com
+- GitHub: https://github.com/bottk123-ctrl
+- Оплата: USDT (TRC20) или перевод; для новых заказов — предоплата 50%.
+
+## English summary
+
+Romanchik is a freelance Python developer based in Minsk (Belarus). Services: Telegram bots (from $80), automation and scrapers (from $50), Streamlit dashboards (from $100), video pipelines with FFmpeg/Whisper (from $70), desktop apps with CustomTkinter (from $60), OAuth/REST API integrations (from $90). Open-source projects: content-analyzer, TikTok-Movie-Cutter, file-organizer, chrome-focus-mode, bj-counter. Contact: Telegram @KiIIrne, bottiktik123@gmail.com.

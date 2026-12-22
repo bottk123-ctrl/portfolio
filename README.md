@@ -14,8 +14,11 @@ portfolio/
 ├── script.js    # language toggle, video previews
 ├── assets/      # previews (1200x750 JPG), demo videos (960x600 MP4), icons, og-image.png
 ├── favicon.ico  # multi-size favicon (16/32/48)
-├── robots.txt   # crawler rules + sitemap link
+├── robots.txt   # crawler rules (search + AI bots) + sitemap link
 ├── sitemap.xml  # RU/EN URLs with hreflang alternates
+├── llms.txt     # LLM-friendly summary (llmstxt.org format)
+├── llms-full.txt# full RU/EN description for AI assistants
+├── <indexnow-key>.txt # IndexNow key for instant indexing (Bing/Yandex)
 └── .nojekyll    # tells GitHub Pages to serve files as-is
 ```
 
@@ -72,8 +75,14 @@ pause/play button (visible on hover/focus, always on touch devices).
 - `sitemap.xml` + `robots.txt`
 - `hreflang` alternates: `ru` → `/`, `en` → `/?lang=en`, `x-default` → `/`
 - JSON-LD `ProfilePage` + `Person` (services, prices, contacts) in `index.html`
+- `<meta name="robots">` index/follow + canonical
 - Open Graph image `assets/og-image.png` (1200x630), favicons and
   `apple-touch-icon.png`
+- `llms.txt` + `llms-full.txt` for AI assistants (ChatGPT, Claude, Perplexity, etc.)
+- Explicit allow rules for AI crawlers in `robots.txt`
+- IndexNow key file `<key>.txt` — after content changes, ping
+  `https://api.indexnow.org/indexnow` with `{host, key, keyLocation, urlList}`
+  to notify Bing/Yandex/Seznam immediately
 
 ## Fonts
 

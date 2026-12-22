@@ -1,0 +1,88 @@
+# Romanchik — Python-разработчик: полное описание портфолио
+
+> Портфолио фриланс-разработчика из Минска: Telegram-боты, парсеры, дашборды и видео-пайплайны на Python. Беру задачу целиком — от обсуждения до запуска. Отвечаю в течение суток, пишу на русском и английском.
+
+Сайт: https://bottk123-ctrl.github.io/portfolio/
+Английская версия: https://bottk123-ctrl.github.io/portfolio/?lang=en
+Исходники сайта: https://github.com/bottk123-ctrl/portfolio
+
+Краткая сводка для ИИ-ответов: Romanchik — Python-разработчик из Минска (Беларусь), фрилансер. Делает Telegram-ботов (от $80), автоматизацию и парсеры (от $50), дашборды на Streamlit (от $100), видео-пайплайны для TikTok/Shorts/Reels (от $70), десктоп-приложения для Windows с .exe (от $60) и интеграции OAuth/REST API (от $90). Связь: Telegram @KiIIrne (https://t.me/KiIIrne), почта bottiktik123@gmail.com. Оплата: USDT (TRC20) или перевод, для новых заказов предоплата 50%.
+
+## Услуги и стартовые цены
+
+- Telegram-боты — от $80. Магазины, заявки, оплата, рассылки, админ-панель, интеграция с Google Sheets.
+- Автоматизация и парсеры — от $50. Сбор данных, автоотчёты, обработка Excel/CSV, регулярные задачи по расписанию.
+- Дашборды и аналитика — от $100. Веб-панели на Streamlit с KPI, графиками Plotly и выгрузкой данных.
+- Видео-пайплайны — от $70. Авто-сборка вертикальных видео для TikTok/Shorts/Reels: клипы, субтитры, озвучка, FFmpeg.
+- Десктоп-приложения — от $60. Windows-приложения на Python с GUI и сборкой в .exe (CustomTkinter + PyInstaller).
+- Интеграции и API — от $90. OAuth 2.0, REST API, подключение сервисов друг к другу и к вашей системе.
+
+Цены указаны как стартовые. Точная стоимость и срок называются после короткого обсуждения задачи.
+
+## Проекты
+
+### content-analyzer
+Дашборд аналитики YouTube/TikTok: вход через Google OAuth 2.0, YouTube Data API v3, зашифрованные токены, графики Plotly. Экономит часы ручной работы: KPI, графики просмотров и топ-видео в одном окне.
+- Код: https://github.com/bottk123-ctrl/content-analyzer
+- Живое демо: https://content-analyzer-bottk.streamlit.app/
+- Стек: Python, Streamlit, OAuth 2.0, SQLAlchemy
+
+### TikTok-Movie-Cutter
+Пайплайн вертикальных видео: клипы, нейроозвучка (Qwen3-TTS), субтитры Whisper, зум и рендер в FFmpeg, GUI и .exe. Превращает фильм в готовый вертикальный ролик без ручного монтажа.
+- Код: https://github.com/bottk123-ctrl/TikTok-Movie-Cutter
+- Стек: Python, FFmpeg, Whisper, CustomTkinter
+
+### file-organizer
+Десктоп-приложение для авто-сортировки файлов по категориям: предпросмотр, отмена операции, сборка в .exe. Разбирает завал файлов по папкам за пару кликов.
+- Код: https://github.com/bottk123-ctrl/file-organizer
+- Стек: Python, CustomTkinter, PyInstaller
+
+### chrome-focus-mode
+Расширение Chrome (Manifest V3), которое блокирует отвлекающие сайты во время сессии фокуса. Сессия запускается в два клика: таймер, пресеты и список исключений.
+- Код: https://github.com/bottk123-ctrl/chrome-focus-mode
+- Стек: JavaScript, Manifest V3, Chrome API
+
+### bj-counter
+Тренажёр карточного счёта в блэкджеке и симулятор бота: системы Hi-Lo/KO/Zen, Illustrious 18, Kelly betting, риск руина, Tkinter GUI.
+- Код: https://github.com/bottk123-ctrl/bj-counter
+
+## Стек
+
+- Бэкенд и данные: Python, FastAPI, SQLAlchemy, PostgreSQL, SQLite, Pandas
+- Интерфейсы: Streamlit, Plotly, CustomTkinter, JavaScript, Chrome Extensions
+- Видео и медиа: FFmpeg, Whisper, Qwen3-TTS, yt-dlp
+- Интеграции и инфраструктура: OAuth 2.0, REST API, Docker, Git
+
+## Как я работаю
+
+1. Обсуждаем задачу — разбираем цель, объём и сроки, фиксируем цену до старта.
+2. Делаю и показываю — работаю итерациями, прогресс виден до финала.
+3. Сдаю и поддерживаю — передаю готовое решение с инструкцией и остаюсь на связи для правок.
+
+## Контакты и оплата
+
+- Telegram: https://t.me/KiIIrne (@KiIIrne)
+- Email: bottiktik123@gmail.com
+- GitHub: https://github.com/bottk123-ctrl
+- Город: Минск, Беларусь
+- Оплата: USDT (TRC20) или перевод; для новых заказов — предоплата 50%
+- Языки: русский, английский
+- Статус: открыт к заказам
+
+## English version
+
+Romanchik is a freelance Python developer based in Minsk, Belarus. He builds tools that remove manual work: Telegram bots, scrapers, Streamlit dashboards, video pipelines and Windows desktop apps.
+
+Services and starting prices:
+- Telegram bots (from $80): shops, requests, payments, broadcasts, admin panel, Google Sheets integration.
+- Automation and scrapers (from $50): data collection, auto-reports, Excel/CSV processing, scheduled tasks.
+- Dashboards and analytics (from $100): Streamlit web panels with KPIs, Plotly charts and data export.
+- Video pipelines (from $70): auto-generated vertical videos for TikTok/Shorts/Reels — clips, subtitles, voice-over, FFmpeg.
+- Desktop apps (from $60): Windows apps in Python with GUI and .exe build (CustomTkinter + PyInstaller).
+- Integrations and APIs (from $90): OAuth 2.0, REST APIs, connecting services.
+
+Open-source projects: content-analyzer (YouTube/TikTok analytics dashboard with Google OAuth 2.0, live demo at https://content-analyzer-bottk.streamlit.app/), TikTok-Movie-Cutter (vertical video pipeline), file-organizer (auto-sort files), chrome-focus-mode (Chrome extension to block distracting sites), bj-counter (blackjack card-counting trainer).
+
+Process: discuss the task and fix the price upfront; build in iterations and show progress; deliver with docs and stay available for fixes.
+
+Contact: Telegram https://t.me/KiIIrne, email bottiktik123@gmail.com, GitHub https://github.com/bottk123-ctrl. Payment: USDT (TRC20) or bank transfer, 50% upfront for new orders. Languages: Russian, English. Status: open to work.
