@@ -42,10 +42,6 @@
 - Код: https://github.com/bottk123-ctrl/chrome-focus-mode
 - Стек: JavaScript, Manifest V3, Chrome API
 
-### bj-counter
-Тренажёр карточного счёта в блэкджеке и симулятор бота: системы Hi-Lo/KO/Zen, Illustrious 18, Kelly betting, риск руина, Tkinter GUI.
-- Код: https://github.com/bottk123-ctrl/bj-counter
-
 ## Стек
 
 - Бэкенд и данные: Python, FastAPI, SQLAlchemy, PostgreSQL, SQLite, Pandas
@@ -81,7 +77,7 @@ Services and starting prices:
 - Desktop apps (from $60): Windows apps in Python with GUI and .exe build (CustomTkinter + PyInstaller).
 - Integrations and APIs (from $90): OAuth 2.0, REST APIs, connecting services.
 
-Open-source projects: content-analyzer (YouTube/TikTok analytics dashboard with Google OAuth 2.0, live demo at https://content-analyzer-bottk.streamlit.app/), TikTok-Movie-Cutter (vertical video pipeline), file-organizer (auto-sort files), chrome-focus-mode (Chrome extension to block distracting sites), bj-counter (blackjack card-counting trainer).
+Open-source projects: content-analyzer (YouTube/TikTok analytics dashboard with Google OAuth 2.0, live demo at https://content-analyzer-bottk.streamlit.app/), TikTok-Movie-Cutter (vertical video pipeline), file-organizer (auto-sort files), chrome-focus-mode (Chrome extension to block distracting sites).
 
 Process: discuss the task and fix the price upfront; build in iterations and show progress; deliver with docs and stay available for fixes.
 

@@ -43,6 +43,18 @@
     return nav.indexOf("ru") === 0 || nav.indexOf("be") === 0 ? "ru" : "en";
   }
 
+  var canonicalBase = null;
+
+  function updateCanonical(lang) {
+    var link = document.querySelector('link[rel="canonical"]');
+    if (!link) return;
+    if (!canonicalBase) canonicalBase = link.getAttribute("href").split("?")[0];
+    link.setAttribute(
+      "href",
+      lang === DEFAULT_LANG ? canonicalBase : canonicalBase + "?lang=" + lang
+    );
+  }
+
   function syncUrl(lang) {
     try {
       var url = new URL(window.location.href);
@@ -72,6 +84,7 @@
     currentLang = lang;
     document.documentElement.setAttribute("lang", lang);
     document.documentElement.setAttribute("data-lang", lang);
+    updateCanonical(lang);
 
     try {
       localStorage.setItem(STORAGE_KEY, lang);
