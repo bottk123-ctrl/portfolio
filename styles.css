@@ -468,25 +468,43 @@ section[id] { scroll-margin-top: 24px; }
   margin: 20px 0 0;
   padding: 0;
   border-bottom: 1px solid var(--line);
+  transition: border-color 0.25s;
 }
 .workrow {
   position: relative;
-  display: grid;
-  grid-template-columns: 232px minmax(0, 1fr);
-  gap: 28px;
-  align-items: start;
   padding: 24px 0;
   border-top: 1px solid var(--line);
+  transition:
+    padding 0.36s cubic-bezier(0.2, 0.7, 0.2, 1),
+    border-color 0.25s;
+}
+.workrow__card {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  overflow: hidden;
+  border-radius: 0;
+  transition:
+    gap 0.36s cubic-bezier(0.2, 0.7, 0.2, 1),
+    background-color 0.25s,
+    border-radius 0.25s,
+    box-shadow 0.25s;
 }
 .workrow__shot {
   position: relative;
+  flex: 0 0 232px;
+  min-width: 0;
   margin: 0;
+  width: 100%;
   aspect-ratio: 16 / 10;
   overflow: hidden;
   background: #0a1326;
   border: 1px solid var(--line);
   border-radius: 12px;
-  transition: border-color 0.15s;
+  transition:
+    flex-basis 0.36s cubic-bezier(0.2, 0.7, 0.2, 1),
+    border-color 0.25s,
+    border-radius 0.25s;
 }
 .workrow__shot img,
 .workrow__video {
@@ -536,10 +554,15 @@ section[id] { scroll-margin-top: 24px; }
 }
 .workrow:hover .workrow__shot { border-color: var(--line-strong); }
 .workrow__body {
+  flex: 1 1 0%;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 8px;
+  transition:
+    padding 0.36s cubic-bezier(0.2, 0.7, 0.2, 1),
+    gap 0.3s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 .workrow__name {
   margin: 0;
@@ -576,11 +599,61 @@ section[id] { scroll-margin-top: 24px; }
   font-size: 0.93rem;
   font-weight: 500;
   line-height: 1.5;
+  transition: padding-left 0.3s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 .workrow__stack {
   margin: 2px 0 0;
   color: var(--ink-2);
   font-size: 0.84rem;
+}
+
+/* WORK — hovered row unfolds into a featured-style card (desktop pointer) */
+@media (hover: hover) and (pointer: fine) and (min-width: 901px) {
+  .workrow:hover,
+  .workrow:has(:focus-visible) {
+    padding: 16px 0;
+    border-top-color: transparent;
+  }
+  /* hide the divider that would hug the unfolded card from below */
+  .workrow:hover + .workrow,
+  .workrow:has(:focus-visible) + .workrow {
+    border-top-color: transparent;
+  }
+  .worklist:has(.workrow:last-child:hover, .workrow:last-child :focus-visible) {
+    border-bottom-color: transparent;
+  }
+
+  .workrow:hover .workrow__card,
+  .workrow:has(:focus-visible) .workrow__card {
+    gap: 0;
+    align-items: stretch;
+    background: var(--sheet);
+    border-radius: var(--radius);
+    box-shadow: 0 0 0 1px var(--line-strong);
+  }
+  .workrow:hover .workrow__shot,
+  .workrow:has(:focus-visible) .workrow__shot {
+    /* same 1.15fr : 1fr split as the featured .project card */
+    flex: 0 0 53.4884%;
+    border-width: 0 1px 0 0;
+    border-color: var(--line);
+    border-radius: 0;
+  }
+  .workrow:hover .workrow__body,
+  .workrow:has(:focus-visible) .workrow__body {
+    align-self: stretch;
+    gap: 12px;
+    padding: 28px 28px 26px;
+  }
+  .workrow:hover .workrow__outcome,
+  .workrow:has(:focus-visible) .workrow__outcome {
+    padding-left: 14px;
+  }
+  .workrow:hover .workrow__stack,
+  .workrow:has(:focus-visible) .workrow__stack {
+    margin-top: auto;
+    padding-top: 8px;
+  }
 }
 
 /* STACK */
@@ -730,11 +803,13 @@ section[id] { scroll-margin-top: 24px; }
   .project__body { padding: 22px 22px 22px; }
   .project__stack { margin-top: 4px; }
 
-  .workrow {
-    grid-template-columns: minmax(0, 1fr);
+  .workrow__card {
+    flex-direction: column;
+    align-items: stretch;
     gap: 14px;
   }
-  .workrow__shot { max-width: 100%; }
+  .workrow__shot { flex: none; max-width: 100%; }
+  .workrow__body { flex: none; }
 
   .steps { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .step {
