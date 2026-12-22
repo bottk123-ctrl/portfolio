@@ -16,6 +16,8 @@
     }
   };
 
+  var currentLang = DEFAULT_LANG;
+
   function readLangParam() {
     try {
       var param = new URLSearchParams(window.location.search).get("lang");
@@ -52,7 +54,22 @@
     }
   }
 
+  function refreshMediaLabels(lang) {
+    var buttons = document.querySelectorAll(".media-toggle");
+    for (var i = 0; i < buttons.length; i++) {
+      var state = buttons[i].getAttribute("data-state") || "paused";
+      var label = buttons[i].getAttribute("data-" + lang + "-" + state);
+      if (label) buttons[i].setAttribute("aria-label", label);
+    }
+    var videos = document.querySelectorAll("video[data-ru-label][data-en-label]");
+    for (var j = 0; j < videos.length; j++) {
+      var videoLabel = videos[j].getAttribute("data-" + lang + "-label");
+      if (videoLabel) videos[j].setAttribute("aria-label", videoLabel);
+    }
+  }
+
   function applyLang(lang) {
+    currentLang = lang;
     document.documentElement.setAttribute("lang", lang);
     document.documentElement.setAttribute("data-lang", lang);
 
@@ -87,6 +104,83 @@
         lang === "ru" ? "Switch to English" : "Переключить на русский"
       );
     }
+
+    refreshMediaLabels(lang);
+  }
+
+  function setupVideos() {
+    var videos = Array.prototype.slice.call(document.querySelectorAll("video.workrow__video"));
+    if (!videos.length) return;
+
+    var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    function setState(video, playing) {
+      var btn = video.parentElement.querySelector(".media-toggle");
+      if (btn) btn.setAttribute("data-state", playing ? "playing" : "paused");
+      refreshMediaLabels(currentLang);
+    }
+
+    function safePlay(video) {
+      if (reduceMotion) return;
+      var promise = video.play();
+      if (promise && typeof promise.catch === "function") promise.catch(function () {});
+    }
+
+    videos.forEach(function (video) {
+      var btn = video.parentElement.querySelector(".media-toggle");
+      video._userPaused = false;
+      video._inView = false;
+
+      video.addEventListener("play", function () { setState(video, true); });
+      video.addEventListener("pause", function () { setState(video, false); });
+      setState(video, false);
+
+      if (btn) {
+        btn.addEventListener("click", function () {
+          if (video.paused) {
+            video._userPaused = false;
+            var promise = video.play();
+            if (promise && typeof promise.catch === "function") promise.catch(function () {});
+          } else {
+            video._userPaused = true;
+            video.pause();
+          }
+        });
+      }
+    });
+
+    // Reduced motion: keep posters; playback only on explicit click.
+    if (reduceMotion) return;
+
+    if ("IntersectionObserver" in window) {
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          var video = entry.target;
+          video._inView = entry.isIntersecting;
+          if (entry.isIntersecting) {
+            if (!video._userPaused && !document.hidden) safePlay(video);
+          } else {
+            video.pause();
+          }
+        });
+      }, { threshold: 0.2 });
+      videos.forEach(function (video) { observer.observe(video); });
+    } else {
+      videos.forEach(function (video) {
+        video._inView = true;
+        safePlay(video);
+      });
+    }
+
+    document.addEventListener("visibilitychange", function () {
+      videos.forEach(function (video) {
+        if (document.hidden) {
+          video.pause();
+        } else if (video._inView && !video._userPaused) {
+          safePlay(video);
+        }
+      });
+    });
   }
 
   var current = detectLang();
@@ -104,4 +198,6 @@
 
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+  setupVideos();
 })();

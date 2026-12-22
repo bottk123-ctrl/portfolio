@@ -9,10 +9,13 @@ Bilingual (RU / EN) static site — no build step, no dependencies.
 
 ```
 portfolio/
-├── index.html   # markup with data-ru / data-en translations
+├── index.html   # markup with data-ru / data-en translations + JSON-LD
 ├── styles.css   # styling
-├── script.js    # language toggle (persisted in localStorage)
-├── assets/      # project preview images (1200x750 JPEG)
+├── script.js    # language toggle, video previews
+├── assets/      # previews (1200x750 JPG), demo videos (960x600 MP4), icons, og-image.png
+├── favicon.ico  # multi-size favicon (16/32/48)
+├── robots.txt   # crawler rules + sitemap link
+├── sitemap.xml  # RU/EN URLs with hreflang alternates
 └── .nojekyll    # tells GitHub Pages to serve files as-is
 ```
 
@@ -50,6 +53,27 @@ Add or remove services in the `<ul class="pricelist">` list and projects in
 Russian is the default. English can be forced with `?lang=en`; the toggle
 stores the choice in `localStorage` and keeps the URL in sync. Titles and
 meta descriptions for both languages live in `script.js` (`META`).
+
+## Demo videos
+
+The three compact project rows use muted looping MP4 previews (960x600, H.264,
+no audio) with the JPG stills as `poster`:
+
+- `assets/file-organizer.mp4` — real app run: pick folder → preview → sort → undo
+- `assets/tiktok-movie-cutter.mp4` — real GUI: fill the task form
+- `assets/chrome-focus-mode.mp4` — real extension: start timer → site blocked → stop
+
+Videos start only when scrolled into view (`IntersectionObserver`), pause
+offscreen, stay paused under `prefers-reduced-motion`, and each has a
+pause/play button (visible on hover/focus, always on touch devices).
+
+## SEO
+
+- `sitemap.xml` + `robots.txt`
+- `hreflang` alternates: `ru` → `/`, `en` → `/?lang=en`, `x-default` → `/`
+- JSON-LD `ProfilePage` + `Person` (services, prices, contacts) in `index.html`
+- Open Graph image `assets/og-image.png` (1200x630), favicons and
+  `apple-touch-icon.png`
 
 ## Fonts
 

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bottk123-ctrl.github.io/portfolio/sitemap.xml

@@ -11,16 +11,67 @@
   <meta property="og:description" content="Telegram-боты, парсеры, дашборды и видео-пайплайны. Беру задачу целиком — от обсуждения до запуска." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://bottk123-ctrl.github.io/portfolio/" />
-  <meta property="og:image" content="https://bottk123-ctrl.github.io/portfolio/assets/content-analyzer.jpg" />
+  <meta property="og:image" content="https://bottk123-ctrl.github.io/portfolio/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="750" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Romanchik — Python-разработчик. Автоматизирую рутину: Telegram-боты, парсеры, дашборды и видео-пайплайны на Python." />
   <meta property="og:locale" content="ru_RU" />
   <meta property="og:locale:alternate" content="en_US" />
   <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <link rel="alternate" hreflang="ru" href="https://bottk123-ctrl.github.io/portfolio/" />
+  <link rel="alternate" hreflang="en" href="https://bottk123-ctrl.github.io/portfolio/?lang=en" />
+  <link rel="alternate" hreflang="x-default" href="https://bottk123-ctrl.github.io/portfolio/" />
+  <link rel="sitemap" type="application/xml" href="sitemap.xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@600&family=Unbounded:wght@600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "@id": "https://bottk123-ctrl.github.io/portfolio/",
+    "url": "https://bottk123-ctrl.github.io/portfolio/",
+    "name": "Romanchik — Python-разработчик",
+    "inLanguage": ["ru", "en"],
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Romanchik",
+      "jobTitle": "Python-разработчик",
+      "description": "Python-разработчик из Минска: Telegram-боты, парсеры, дашборды и видео-пайплайны на Python.",
+      "url": "https://bottk123-ctrl.github.io/portfolio/",
+      "email": "mailto:bottiktik123@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Minsk",
+        "addressCountry": "BY"
+      },
+      "sameAs": [
+        "https://github.com/bottk123-ctrl",
+        "https://t.me/KiIIrne"
+      ],
+      "knowsLanguage": ["ru", "en"],
+      "knowsAbout": [
+        "Python", "Telegram bots", "Web scraping", "Dashboards",
+        "Streamlit", "FastAPI", "SQLAlchemy", "FFmpeg", "Whisper",
+        "CustomTkinter", "Chrome extensions"
+      ],
+      "makesOffer": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Telegram-боты" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 80, "priceCurrency": "USD" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Автоматизация и парсеры" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 50, "priceCurrency": "USD" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Дашборды и аналитика" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 100, "priceCurrency": "USD" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Видео-пайплайны" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 70, "priceCurrency": "USD" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Десктоп-приложения" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 60, "priceCurrency": "USD" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Интеграции и API" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": 90, "priceCurrency": "USD" } }
+      ]
+    }
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main" data-ru="Перейти к содержанию" data-en="Skip to content">Перейти к содержанию</a>
@@ -210,10 +261,19 @@
           <ul class="worklist">
             <li class="workrow">
               <figure class="workrow__shot">
-                <img src="assets/tiktok-movie-cutter.jpg" width="1200" height="750" loading="lazy"
-                     data-ru-alt="Окно TikTok Movie Cutter: запрос фильма, озвучка и кнопка генерации видео"
-                     data-en-alt="TikTok Movie Cutter window: movie query, voice-over and generate button"
-                     alt="Окно TikTok Movie Cutter: запрос фильма, озвучка и кнопка генерации видео" />
+                <video class="workrow__video" muted loop playsinline preload="metadata"
+                       poster="assets/tiktok-movie-cutter.jpg" width="960" height="600"
+                       aria-label="Демо TikTok Movie Cutter: заполнение задачи в окне приложения"
+                       data-ru-label="Демо TikTok Movie Cutter: заполнение задачи в окне приложения"
+                       data-en-label="TikTok Movie Cutter demo: filling in a task in the app window">
+                  <source src="assets/tiktok-movie-cutter.mp4" type="video/mp4" />
+                </video>
+                <button class="media-toggle" type="button" data-state="paused" aria-label="Воспроизвести"
+                        data-ru-playing="Пауза" data-en-playing="Pause"
+                        data-ru-paused="Воспроизвести" data-en-paused="Play">
+                  <svg class="icon-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
+                  <svg class="icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11a.6.6 0 0 0 .9.5l9-5.5a.6.6 0 0 0 0-1l-9-5.5a.6.6 0 0 0-.9.5Z"/></svg>
+                </button>
               </figure>
               <div class="workrow__body">
                 <h3 class="workrow__name">
@@ -235,10 +295,19 @@
 
             <li class="workrow">
               <figure class="workrow__shot">
-                <img src="assets/file-organizer.jpg" width="1200" height="750" loading="lazy"
-                     data-ru-alt="Окно File Organizer: список файлов и папок, в которые они переедут"
-                     data-en-alt="File Organizer window: list of files and their target folders"
-                     alt="Окно File Organizer: список файлов и папок, в которые они переедут" />
+                <video class="workrow__video" muted loop playsinline preload="metadata"
+                       poster="assets/file-organizer.jpg" width="960" height="600"
+                       aria-label="Демо File Organizer: предпросмотр, сортировка и отмена"
+                       data-ru-label="Демо File Organizer: предпросмотр, сортировка и отмена"
+                       data-en-label="File Organizer demo: preview, sort and undo">
+                  <source src="assets/file-organizer.mp4" type="video/mp4" />
+                </video>
+                <button class="media-toggle" type="button" data-state="paused" aria-label="Воспроизвести"
+                        data-ru-playing="Пауза" data-en-playing="Pause"
+                        data-ru-paused="Воспроизвести" data-en-paused="Play">
+                  <svg class="icon-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
+                  <svg class="icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11a.6.6 0 0 0 .9.5l9-5.5a.6.6 0 0 0 0-1l-9-5.5a.6.6 0 0 0-.9.5Z"/></svg>
+                </button>
               </figure>
               <div class="workrow__body">
                 <h3 class="workrow__name">
@@ -260,10 +329,19 @@
 
             <li class="workrow">
               <figure class="workrow__shot">
-                <img src="assets/chrome-focus-mode.jpg" width="1200" height="750" loading="lazy"
-                     data-ru-alt="Попап расширения Focus Mode: таймер, кнопки запуска и список исключений"
-                     data-en-alt="Focus Mode extension popup: timer, start buttons and exception list"
-                     alt="Попап расширения Focus Mode: таймер, кнопки запуска и список исключений" />
+                <video class="workrow__video" muted loop playsinline preload="metadata"
+                       poster="assets/chrome-focus-mode.jpg" width="960" height="600"
+                       aria-label="Демо Focus Mode: запуск таймера, блокировка сайта и выключение"
+                       data-ru-label="Демо Focus Mode: запуск таймера, блокировка сайта и выключение"
+                       data-en-label="Focus Mode demo: starting the timer, blocking a site and stopping">
+                  <source src="assets/chrome-focus-mode.mp4" type="video/mp4" />
+                </video>
+                <button class="media-toggle" type="button" data-state="paused" aria-label="Воспроизвести"
+                        data-ru-playing="Пауза" data-en-playing="Pause"
+                        data-ru-paused="Воспроизвести" data-en-paused="Play">
+                  <svg class="icon-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
+                  <svg class="icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11a.6.6 0 0 0 .9.5l9-5.5a.6.6 0 0 0 0-1l-9-5.5a.6.6 0 0 0-.9.5Z"/></svg>
+                </button>
               </figure>
               <div class="workrow__body">
                 <h3 class="workrow__name">
