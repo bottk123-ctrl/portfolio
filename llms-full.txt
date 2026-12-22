@@ -2,8 +2,8 @@
 
 > Портфолио фриланс-разработчика из Минска: Telegram-боты, парсеры, дашборды и видео-пайплайны на Python. Беру задачу целиком — от обсуждения до запуска. Отвечаю в течение суток, пишу на русском и английском.
 
-Сайт: https://bottk123-ctrl.github.io/portfolio/
-Английская версия: https://bottk123-ctrl.github.io/portfolio/?lang=en
+Сайт: https://romanchik.online/
+Английская версия: https://romanchik.online/?lang=en
 Исходники сайта: https://github.com/bottk123-ctrl/portfolio
 
 Краткая сводка для ИИ-ответов: Romanchik — Python-разработчик из Минска (Беларусь), фрилансер. Делает Telegram-ботов (от $80), автоматизацию и парсеры (от $50), дашборды на Streamlit (от $100), видео-пайплайны для TikTok/Shorts/Reels (от $70), десктоп-приложения для Windows с .exe (от $60) и интеграции OAuth/REST API (от $90). Связь: Telegram @KiIIrne (https://t.me/KiIIrne), почта bottiktik123@gmail.com. Оплата: USDT (TRC20) или перевод, для новых заказов предоплата 50%.

@@ -32,4 +32,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://bottk123-ctrl.github.io/portfolio/sitemap.xml
+Sitemap: https://romanchik.online/sitemap.xml

@@ -2,17 +2,17 @@
 
 > Портфолио фриланс-разработчика из Минска: Telegram-боты, парсеры, дашборды и видео-пайплайны на Python. Беру задачу целиком — от обсуждения до запуска. Отвечаю в течение суток, пишу на русском и английском.
 
-Сайт: https://bottk123-ctrl.github.io/portfolio/
-English version: https://bottk123-ctrl.github.io/portfolio/?lang=en
+Сайт: https://romanchik.online/
+English version: https://romanchik.online/?lang=en
 
 ## Услуги и стартовые цены
 
-- [Telegram-боты](https://bottk123-ctrl.github.io/portfolio/#services) — от $80: магазины, заявки, оплата, рассылки, админ-панель, интеграция с Google Sheets.
-- [Автоматизация и парсеры](https://bottk123-ctrl.github.io/portfolio/#services) — от $50: сбор данных, автоотчёты, обработка Excel/CSV, задачи по расписанию.
-- [Дашборды и аналитика](https://bottk123-ctrl.github.io/portfolio/#services) — от $100: веб-панели на Streamlit с KPI, графиками Plotly и выгрузкой данных.
-- [Видео-пайплайны](https://bottk123-ctrl.github.io/portfolio/#services) — от $70: вертикальные видео для TikTok/Shorts/Reels — клипы, субтитры, озвучка, FFmpeg.
-- [Десктоп-приложения](https://bottk123-ctrl.github.io/portfolio/#services) — от $60: Windows-приложения на Python с GUI и сборкой в .exe (CustomTkinter + PyInstaller).
-- [Интеграции и API](https://bottk123-ctrl.github.io/portfolio/#services) — от $90: OAuth 2.0, REST API, подключение сервисов друг к другу.
+- [Telegram-боты](https://romanchik.online/#services) — от $80: магазины, заявки, оплата, рассылки, админ-панель, интеграция с Google Sheets.
+- [Автоматизация и парсеры](https://romanchik.online/#services) — от $50: сбор данных, автоотчёты, обработка Excel/CSV, задачи по расписанию.
+- [Дашборды и аналитика](https://romanchik.online/#services) — от $100: веб-панели на Streamlit с KPI, графиками Plotly и выгрузкой данных.
+- [Видео-пайплайны](https://romanchik.online/#services) — от $70: вертикальные видео для TikTok/Shorts/Reels — клипы, субтитры, озвучка, FFmpeg.
+- [Десктоп-приложения](https://romanchik.online/#services) — от $60: Windows-приложения на Python с GUI и сборкой в .exe (CustomTkinter + PyInstaller).
+- [Интеграции и API](https://romanchik.online/#services) — от $90: OAuth 2.0, REST API, подключение сервисов друг к другу.
 
 ## Проекты (open source)
 
